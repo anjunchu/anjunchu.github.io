@@ -1,3 +1,19 @@
+- title: "A simple route to Heisenberg-limited sensing beyond weak static signals"
+  authors: "**Anjun Chu**, Martin Koppenhöfer, and Aashish A. Clerk"
+  venue: "arXiv:2612.16230"
+  year: 2026
+  status: "Preprint"
+  doi:
+  arxiv: https://arxiv.org/abs/2612.16230
+  pdf:
+  supplement:
+  news:
+  selected: true
+  groups:
+    - theory-work
+    - quantum-metrology
+    - open-quantum-systems
+    - cavity-qed
 - title: "Extracting information from a superradiant burst using simple measurements"
   authors: "Federico Belliardo, **Anjun Chu**, Martin Koppenhöfer, and Aashish A. Clerk"
   venue: "PRX Quantum 7, 043029"
